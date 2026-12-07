@@ -12,7 +12,7 @@
 
 ### About
 
-I'm Effa. I work in GRC and blue team security: audits, risk and ISO standards on one side, logs and investigations on the other. Currently doing a Masters in Information Security at MCS, NUST.
+I'm Effa. I work in GRC and blue team security: audits, risk and ISO standards on one side, logs and investigations on the other. Currently a Cybersecurity Operations Analyst L2 at ABHI Microfinance Bank, while doing a Masters in Information Security at MCS, NUST.
 
 ### Certifications
 
@@ -77,11 +77,3 @@ I'm Effa. I work in GRC and blue team security: audits, risk and ISO standards o
 **Forensics and malware:** Volatility · Autopsy · FTK Imager · KAPE · YARA<br>
 **Network:** Wireshark · Nmap<br>
 **Testing:** Burp Suite · Metasploit
-
----
-
-<div align="center">
-
-Open to GRC and SOC opportunities
-
-</div>
